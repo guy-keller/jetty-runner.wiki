@@ -2,7 +2,7 @@ _Pre-requisites_: Java 8, Maven and git
 
 1) _Download and install_ **IntelliJ** and the **IDEA Jetty Runner Plugin**
 2) $git clone https://github.com/guikeller/AngularJS-RESTful-Sample.git
-3) Import the project "**AngularJS-RESTful-Sample**" on IntelliJ, right click: "**Build**"
+3) Import the project "**AngularJS-RESTful-Sample**" on _IntelliJ_, right click: "**Build**"
 ![Build](https://raw.githubusercontent.com/guikeller/blob/master/Build.png)
 4) Run (_top menu_) -> Edit Configurations -> **+** (_plus sign_) -> Jetty Runner
 ![Conf](https://raw.githubusercontent.com/guikeller/blob/master/Conf.png)
