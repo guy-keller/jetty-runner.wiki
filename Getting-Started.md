@@ -10,3 +10,6 @@ _Pre-requisites_: Java 8, Maven and git
 ![Run](https://raw.githubusercontent.com/guikeller/blob/master/Run.png)
 6) Have fun - http://localhost:8080/AngularJS-RESTful-Sample
 ![Enjoy](https://raw.githubusercontent.com/guikeller/blob/master/Access.png)
+
+PS: Thanks and credits to @AllenFang for pushing the "AngularJS-RESTful-Sample" to Github.
+Project source: https://github.com/AllenFang/AngularJS-RESTful-Sample
